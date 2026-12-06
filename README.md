@@ -2,10 +2,6 @@
 
 A speculative communication technology set in 2060, China. Class final project website.
 
-## Files
-- `index.html` is the entire site (all images are embedded, no other files needed).
-
-## Put it on GitHub Pages
 1. Create a new repository on GitHub and upload `index.html` and `README.md` to the root.
 2. Go to Settings → Pages.
 3. Under "Build and deployment", set Source to "Deploy from a branch", choose `main` and `/ (root)`, then Save.
